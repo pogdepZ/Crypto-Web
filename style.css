@@ -1,0 +1,7 @@
+#floating li {
+  flex-shrink:0;
+}
+
+#submit:cursor[pointer]{
+  background-color: red;
+}

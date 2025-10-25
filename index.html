@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="sticky top-0 text-white bg-gradient-to-r from-[#2B1B56] to-[#0C163B] w-[100%] z-[999]" id="header">
+        <div class="w-[100%] lg:w-[95%] mx-auto flex items-center p-4 justify-between ">
+            <img src="logo.png" class="w-60 " />
+            <ul class="flex gap-8 xl:text-lg md:text-md hidden lg:flex">
+                <a href="#" class="hover:underline">
+                    <li>Home</li>
+                </a>
+                <a href="#" class="hover:underline">
+                    <li>Exchange</li>
+                </a>
+                <a href="#" class="hover:underline">
+                    <li>Features</li>
+                </a>
+                <a href="#" class="hover:underline">
+                    <li>FAQ</li>
+                </a>
+                <a href="#" class="hover:underline">
+                    <li>Contact Us</li>
+                </a>
+                <a href="#" class="hover:underline">
+                    <li>Docs</li>
+                </a>
+            </ul>
+            <div class="flex gap-4 hidden lg:flex">
+                <button
+                    class="bg-gradient-to-r from-[#BC28DF] to-[#4467DE] px-10 py-4 rounded hover:from-[#4467DE] hover:to-[#BC28DF]">
+                    Sign in
+                </button>
+                <button
+                    class="bg-gradient-to-r from-[#4467DE] to-[#BC28DF] px-10 py-4 rounded hover:from-[#BC28DF] hover:to-[#4467DE]">
+                    Sign up
+                </button>
+            </div>
+            <div class="lg:hidden ">
+                <i class="fa-solid fa-bars text-4xl" id=""></i>
+            </div>
+        </div>
+    </header>
+    <section class="bg-gradient-to-l from-[#0C163B] to-[#2B1B56] text-white">
+        <div class="w-[100%] lg:w-[95%] mx-auto">
+            <div class="flex items-center pt-[50px] flex flex-col lg:flex-row">
+                <div class="lg:w-[38%] w-[100%] gap-16">
+                    <p class="lg:text-6xl font-bold text-center text-5xl max-w-[800px] mx-auto lg:mx-[0px] lg:max-w-auto md:text-4xl lg:text-left">Buy, Sell & Accept Cryptocurrency with Ease</p>
+                    <div class="text-[10px] lg:text-xl mt-8 mb-8 text-center lg:text-left">
+                        <p>
+                            A fast, secure, and user-friendly platform to trade Bitcoin,
+                        </p>
+                        <p>
+                            Ethereum, and other digital assets. Join millions embracing the
+                        </p>
+                        <p>future of finance.</p>
+                    </div>
+                    <div class="flex items-center gap-8 mb-8 justify-center">
+                        <button
+                            class="bg-gradient-to-r from-[#BC28DF] to-[#4467DE] px-14 py-6 rounded-lg hover:from-[#4467DE] hover:to-[#BC28DF] font-bold text-2xl">
+                            Get Started
+                        </button>
+                        <div class="flex items-center gap-4 text-xl">
+                            <i
+                                class="flex fa-solid fa-play border items-center justify-center w-16 h-16 rounded-full border-[#4467DE]"></i>
+                            <span>How It Work</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-[60%] w-[100%]">
+                    <img src="banner.png" />
+                </div>
+            </div>
+            <div class="mx-auto overflow-hidden pb-12 mt-8 ">
+                <ul class="flex w-[100%] justify-between text-center text-3xl" id="floating">
+                    <li class="w-[20%]">
+                        <i class="fa-solid fa-crow text-[#4467DE]"></i>
+                        Birds<span class="text-[#4467DE]">eye</span>
+                    </li>
+                    <li class="w-[20%]">
+                        <span class="inline-block w-10 h-10 bg-[#74A73B] text-center rounded-bl">b</span>break<span
+                            class="text-[#74A73B]">H</span>t
+                    </li>
+                    <li class="w-[20%]"><span>K</span>KeddarN</li>
+                    <li class="w-[20%]">
+                        <span>S</span>Shield<span class="text-[#E4A84F]">T</span>
+                    </li>
+                    <li class="w-[20%]"><span>t</span>Tandov</li>
+                    <li class="w-[20%]">TreeFrh</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="bg-gradient-to-bl from-[#0C163B] to-[#2B1B56] text-white lg:p-12 p-4 pt-12">
+        <div class="w-[100%] lg:w-[95%] lg:mx-auto">
+            <div class="space-y-3 select-none">
+                <h2 class="text-center text-6xl">How It Works</h2>
+                <p class="text-center text-xl opacity-40">
+                    Getting Started With Cryto Is Simple. Creat An Account, Verify Your
+                    Identity,
+                </p>
+                <p class="text-center text-xl opacity-40">
+                    And Start Buying, Selling, Or Accepting Digital Currencies In Just A
+                    Few Clicks
+                </p>
+                <p class="text-center text-xl opacity-40">- All On A Secure And Platform</p>
+            </div>
+            <div class="flex justify-between mt-[100px] flex-col md:flex-row md:flex-wrap lg:flex-nowrap gap-8">
+                <div class="relative w-[100%] md:w-[45%] lg:w-[30%]  cursor-pointer text-center bg-[#0C1B44] p-8  hover:outline hover:outline-[#601983] hover:outline-offset-2 hover:scale-110"
+                    id="section">
+                    <div
+                        class="size-24 rounded-full bg-black flex justify-center items-center bg-gradient-to-r from-[#601983] to-[#193C83] absolute top-0 left-1/2 -translate-x-[50%] -translate-y-[50%]">
+                        <i class="fa-solid fa-user text-4xl"></i>
+                    </div>
+                    <img src="bg-arrow.png" class="w-28" />
+                    <div class="mt-8">
+                        <p class="text-2xl">Create Account</p>
+                        <p>
+                            Sign up with your email, set up a secure password, and verify
+                            your identity to unlock full access to the platform. Getting
+                            started takes just a few minutes.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative w-[100%] md:w-[45%] lg:w-[30%]  cursor-pointer text-center bg-[#0C1B44] p-8 hover:outline hover:outline-[#601983] hover:outline-offset-2 hover:scale-110"
+                    id="section">
+                    <div
+                        class="size-24 rounded-full bg-black flex justify-center items-center bg-gradient-to-r from-[#601983] to-[#193C83] absolute top-0 left-1/2 -translate-x-[50%] -translate-y-[50%]">
+                        <i class="fa-solid fa-credit-card text-4xl"></i>
+                    </div>
+                    <img src="bg-arrow.png" class="w-28" />
+                    <div class="mt-8">
+                        <p class="text-2xl">Add Funds</p>
+                        <p>
+                            Deposit money using your preferred payment method — bank transfer, debit card, or crypto
+                            wallet — and get ready to explore the world of digital assets.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative w-[100%] md:w-[45%] lg:w-[30%]  cursor-pointer text-center bg-[#0C1B44] p-8 hover:outline hover:outline-[#601983] hover:outline-offset-2 hover:scale-110"
+                    id="section">
+                    <div
+                        class="size-24 rounded-full bg-black flex justify-center items-center bg-gradient-to-r from-[#601983] to-[#193C83] absolute top-0 left-1/2 -translate-x-[50%] -translate-y-[50%]">
+                        <i class="fa-solid fa-bitcoin-sign text-4xl"></i>
+                    </div>
+                    <img src="bg-arrow.png" class="w-28" />
+                    <div class="mt-8">
+                        <p class="text-2xl">Buy, Sell & Exchange</p>
+                        <p>
+                            Easily buy or sell cryptocurrencies like Bitcoin and Ethereum, or convert between coins —
+                            all with real-time rates and low transaction fees.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class=" w-[100%] lg:w-[95%] lg:mx-auto bg-[#132259] p-[40px] mt-28 rounded-[20px] overflow-hidden">
+                <p class="text-2xl mb-8">Market Trend Live StreamS</p>
+                <table class="w-[100%] border border-2 border-[#091945] text-center text-[13px] md:text-xl ">
+                    <thead>
+                        <tr class="bg-[#091945] ">
+                            <th class="p-5">#</th>
+                            <th class="text-left">NAME</th>
+                            <th>PRICE</th>
+                            <th>CHANGE 24H</th>
+                            <th>MARKET CAP</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border border-b-2 border-[#091945]">
+                            <td class="p-10 grow-1">
+                                1
+                            </td>
+                            <td class="text-left">
+                                <div class="flex items-center gap-4">
+                                    <i
+                                        class="fa-solid fa-bitcoin-sign text-[#F7931A] text-2xl flex size-16 rounded-full bg-[#40384C] justify-center items-center "></i>
+                                    <span class="text-xl">Bitcoin(BTC)</span>
+                                </div>
+                            </td>
+                            <td>
+                                $16,458.23
+                            </td>
+                            <td class="text-[#82AAE9]">
+                                3.96%
+                            </td>
+                            <td>
+                                $16,828.25
+                            </td>
+                            <td class="text-[#82AAE9]">
+                                Buy
+                            </td>
+                        </tr>
+                        <tr class="border border-b-2 border-[#091945]">
+                            <td class="p-10 grow-1">
+                                1
+                            </td>
+                            <td class="text-left">
+                                <div class="flex items-center gap-4">
+                                    <i
+                                        class="fa-solid fa-bitcoin-sign text-[#F7931A] text-xl md:text-2xl flex size-16 rounded-full bg-[#40384C] justify-center items-center "></i>
+                                    <span class="text-lg md:text-xl">Bitcoin(BTC)</span>
+                                </div>
+                            </td>
+                            <td>
+                                $16,458.23
+                            </td>
+                            <td class="text-[#82AAE9]">
+                                3.96%
+                            </td>
+                            <td>
+                                $16,828.25
+                            </td>
+                            <td class="text-[#82AAE9]">
+                                Buy
+                            </td>
+                        </tr>
+                        <tr class="border border-b-2 border-[#091945]">
+                            <td class="p-10 grow-1">
+                                1
+                            </td>
+                            <td class="text-left">
+                                <div class="flex items-center gap-4">
+                                    <i
+                                        class="fa-solid fa-bitcoin-sign text-[#F7931A] text-2xl flex size-16 rounded-full bg-[#40384C] justify-center items-center "></i>
+                                    <span class="text-xl">Bitcoin(BTC)</span>
+                                </div>
+                            </td>
+                            <td>
+                                $16,458.23
+                            </td>
+                            <td class="text-[#82AAE9]">
+                                3.96%
+                            </td>
+                            <td>
+                                $16,828.25
+                            </td>
+                            <td class="text-[#82AAE9]">
+                                Buy
+                            </td>
+                        </tr>
+                        <tr class="border border-b-2 border-[#091945]">
+                            <td class="p-10 grow-1">
+                                1
+                            </td>
+                            <td class="text-left">
+                                <div class="flex items-center gap-4">
+                                    <i
+                                        class="fa-solid fa-bitcoin-sign text-[#F7931A] text-2xl flex size-16 rounded-full bg-[#40384C] justify-center items-center "></i>
+                                    <span class="text-xl">Bitcoin(BTC)</span>
+                                </div>
+                            </td>
+                            <td>
+                                $16,458.23
+                            </td>
+                            <td class="text-[#82AAE9]">
+                                3.96%
+                            </td>
+                            <td>
+                                $16,828.25
+                            </td>
+                            <td class="text-[#82AAE9]">
+                                Buy
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <img src="Untitled.png">
+        <div class="w-[100%] lg:w-[95%] lg:mx-auto mt-24">
+            <div class="text-center space-y-5">
+                <p class="text-[#BC28DF] text-xl">FEATURES</p>
+                <h2 class="max-w-[800px] text-6xl mx-auto font-bold opacity-70">The Most Trusted Platform for Digital
+                    Currency</h2>
+                <p class="max-w-[700px] text-xl mx-auto opacity-70">Discover powerful tools designed to help you
+                    securely buy, sell, and manage your crypto assets — trusted by traders, investors, and businesses
+                    worldwide.</p>
+            </div>
+            <div class="flex flex-col md:flex-row flex-wrap justify-between mt-12 gap-4">
+                <div class="w-[100%] md:w-[45%] lg:w-[30%] bg-[#0C1B44] p-8 space-y-3">
+                    <i
+                        class="fa-solid fa-shield text-4xl flex size-16 rounded-full bg-white bg-gradient-to-r from-[#601983] to-[#193C83] justify-center items-center"></i>
+                    <p class="text-xl opacity-80">Secure Storage</p>
+                    <span class="inline-block opacity-40">Your crypto is protected with advanced encryption and offline
+                        cold wallets, ensuring top-tier security and privacy.</span>
+                </div>
+                <div class=" w-[100%] md:w-[45%] lg:w-[30%] bg-[#0C1B44] p-8 space-y-3">
+                    <i
+                        class="fa-solid fa-coins text-4xl flex size-16 rounded-full bg-white bg-gradient-to-r from-[#601983] to-[#193C83] justify-center items-center"></i>
+                    <p class="text-xl opacity-80">Free to Use</p>
+                    <span class="inline-block opacity-40">Enjoy powerful portfolio tracking, live analytics, and account
+                        management tools — all without any hidden fees.</span>
+                </div>
+                <div class="w-[100%] md:w-[45%] lg:w-[30%] bg-[#0C1B44] p-8 space-y-3">
+                    <i
+                        class="fa-solid fa-database text-4xl flex size-16 rounded-full bg-white bg-gradient-to-r from-[#601983] to-[#193C83] justify-center items-center"></i>
+                    <p class="text-xl opacity-80">Real-Time Price Data</p>
+                    <span class="inline-block opacity-40">Get live crypto prices, market updates, and real-time data
+                        from top global exchanges — all in one place, 24/7.</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="bg-[#0C1B44] text-white p-16">
+        <div class="w-[100%] lg:w-[95%] lg:mx-auto space-y-8">
+            <h2 class="text-5xl max-w-[650px] font-bold text-center mx-auto opacity-90">A Simple, Secure Way to Buy and
+                Sell
+                Cryptocurrency</h2>
+            <p class="text-xl max-w-[700px] mx-auto text-center opacity-80">Buy, sell, and manage digital assets with
+                confidence on
+                a platform built for speed, security, and simplicity — whether you're a beginner or a seasoned trader.
+            </p>
+            <button
+                class="bg-gradient-to-r from-[#BC28DF] to-[#4467DE] px-12 py-4 rounded hover:from-[#4467DE] hover:to-[#BC28DF] mx-auto block text-2xl font-bold">
+                Connect Wallet
+            </button>
+        </div>
+    </section>
+    <section class="bg-gradient-to-bl from-[#0C163B] to-[#2B1B56] text-white px-16 pt-16">
+        <div class="w-[100%] lg:w-[95%] lg:mx-auto">
+            <div class="flex flex-col lg:flex-row w-[100%] items-center pb-12 lg:pb-[0px]">
+                <div class="w-[100%] lg:w-[50%]">
+                    <img src="macbook.png" class="w-[100%]">
+                </div>
+                <div class="w-[100%] lg:w-[40%] space-y-8">
+                    <h2 class="text-6xl max-w-[450px] font-bold lg:max-w-auto">Trade Anytime, Anywhere</h2>
+                    <p class="text-xl opacity-50">Access your crypto portfolio on the go with our secure,
+                        mobile-friendly platform. Whether you're
+                        at home or on the move, you can buy, sell, and manage assets 24/7 — no limits, no downtime.</p>
+                    <div
+                        class="flex justify-between items-center bg-gradient-to-r from-[#BC28DF] to-[#4467DE] bg-clip-text text-transparent">
+                        <div class="flex flex-col items-center">
+                            <i class="fa-solid fa-laptop text-6xl  "></i>
+                            <span class="mt-4 text-xl ">Mac os</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <i class="fa-brands fa-apple text-6xl"></i>
+                            <span class="mt-4 text-xl ">App Store</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <i class="fa-brands fa-windows text-6xl"></i>
+                            <span class="mt-4 text-xl ">Windows</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <i class="fa-brands fa-android text-6xl"></i>
+                            <span class="mt-4 text-xl">Android</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-[#040d26] text-white p-12 overflow-hidden">
+        <div class="w-[100%] lg:w-[95%] lg:mx-auto">
+            <h2 class="text-center text-6xl font-bold opacity-80">Frequently Asked Questions</h2>
+            <p class="text-center text-2xl max-w-[850px] mx-auto mt-8 opacity-50">Have questions about trading,
+                security, or how our platform works? Find clear answers to the most common inquiries to get started with
+                confidence.</p>
+            <div class="lg:flex mt-14 justify-between items-center gap-8">
+                <div class="min-w-[45%] shink-0 space-y-8" id="flowAnswer">
+                    <div class="bg-[#132259] rounded-[20px] p-8">
+                        <div class="flex items-center justify-between">
+                            <p class="text-3xl opacity-70">1.What is Cryptocurrency?</p>
+                            <i class="fa-solid fa-chevron-down cursor-pointer text-[#B730DF]" value="close"></i>
+                        </div>
+                        <p class="hidden mt-6 text-xl opacity-50">
+                            Cryptocurrency is a digital or virtual currency secured by cryptography, making it nearly
+                            impossible to counterfeit or double-spend. It operates on decentralized networks called
+                            blockchains, allowing peer-to-peer transactions without intermediaries.
+                        </p>
+
+                    </div>
+                    <div class="bg-[#132259] rounded-[20px] p-8">
+                        <div class="flex items-center justify-between">
+                            <p class="text-3xl opacity-70">2.Can Cryptocurrency be converted to cash?</p>
+                            <i class="fa-solid fa-chevron-down cursor-pointer text-[#B730DF]" value="close"></i>
+                        </div>
+                        <p class="hidden mt-6 text-xl opacity-50">
+                            Yes, cryptocurrencies can be converted to cash through exchanges, peer-to-peer platforms, or
+                            crypto ATMs. Many platforms allow you to sell your crypto and withdraw funds directly to
+                            your bank account.
+                        </p>
+                    </div>
+                    <div class="bg-[#132259] rounded-[20px] p-8">
+                        <div class="flex items-center justify-between">
+                            <p class="text-3xl opacity-70">3.How long should you hold Cryptocurrency</p>
+                            <i class="fa-solid fa-chevron-down cursor-pointer text-[#B730DF]" value="close"></i>
+                        </div>
+                        <p class="hidden mt-6 text-xl opacity-50">
+                            The holding period depends on your investment goals. Some traders prefer short-term trading
+                            to capitalize on price volatility, while others hold long-term, believing in the asset's
+                            future value growth. Always assess your risk tolerance before deciding.
+                        </p>
+                    </div>
+                </div>
+                <div class="min-w-[70%] shink-0 h-[full] hidden lg:block">
+                    <img src="faq.png" class="h-[full]">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-gradient-to-b from-[#040d26] to-[#362A73] p-8 lg:p-32">
+        <div class="w-[100%] lg:w-[95%] lg:mx-auto">
+            <p class="text-white mb-8 text-6xl font-bold">Get In Touch</p>
+            <form class="border border-1 border-solid p-8 border-[#4467DE] text-[#B4C7ED] space-y-5 rounded-lg">
+                <div class="flex justify-between flex-col md:flex-row">
+                    <div class="w-[100%] md:w-[45%] flex flex-col gap-4">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" placeholder="john"
+                            class="outline-0 rounded-[20px] py-3 bg-transparent p-2 border border-1 border-solid border-[#4467DE] focus:border-[#BC28DF] inputA">
+                    </div>
+                    <div class="w-[100%] md:w-[45%] flex flex-col gap-4">
+                        <label for="lastName">First Name</label>
+                        <input type="text" id="lastName" placeholder="Doe"
+                            class="outline-0 rounded-[20px] py-3 bg-transparent p-2 border border-1 border-solid border-[#4467DE] focus:border-[#BC28DF] inputA">
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row justify-between">
+                    <div class="w-[100%] md:w-[45%] flex flex-col gap-4">
+                        <label for="emailAddress">Email Address</label>
+                        <input type="text" id="emailAddress" placeholder="john.doe@example.com"
+                            class="outline-0 rounded-[20px] py-3 bg-transparent p-2 border border-1 border-solid border-[#4467DE] focus:border-[#BC28DF] inputA">
+                    </div>
+                    <div class="w-[100%] md:w-[45%] flex flex-col gap-4">
+                        <label for="phone">First Name</label>
+                        <input type="text" id="phone" placeholder="+1234567890"
+                            class="outline-0 rounded-[20px] py-3 bg-transparent p-2 border border-1 border-solid border-[#4467DE] focus:border-[#BC28DF] inputA">
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <label for="massage">Message</label>
+                    <textarea id="massage" placeholder="Anything else you wanna communicate"
+                        class="bg-transparent outline-0 border border-1 border-solid border-[#4467DE] p-3 rounded-[20px] focus:border-[#BC28DF] inputA"></textarea>
+                </div>
+                <button class="px-6 py-4 rounded-[40px] bg-[#B4B2DD] text-[black] cursor-not-allowed"
+                    id="submit">Submit</button>
+            </form>
+            <div class="flex mt-28 flex-col lg:flex-row gap-10">
+                <div class="text-white w-[40%] space-y-5">
+                    <p class="font-bold text-3xl flex items-center gap-2"><span
+                            class="inline-flex size-14 bg-black justify-end items-center text-3xl rounded-full bg-gradient-to-r from-[#BC28DF] to-[#4467DE] font-bold">Cr</span>Crypto
+                    </p>
+                    <p class="text-md max-w-[400px] opacity-70">Cryptocurrency is a type of virtual currency that uses cryptography
+                        to secure transactions that
+                        are digitally recorded on a distributed ledger, such as a blockchain.</p>
+                    <div class="flex gap-4">
+                        <i
+                            class="fa-brands fa-instagram text-xl size-10 rounded-full inline-flex justify-center items-center bg-[#3A3A77]"></i>
+                        <i
+                            class="fa-solid fa-volleyball text-xl size-10 rounded-full inline-flex justify-center items-center bg-[#3A3A77]"></i>
+                        <i
+                            class="fa-brands fa-twitter text-xl size-10 rounded-full inline-flex justify-center items-center bg-[#3A3A77]"></i>
+                        <i
+                            class="fa-brands fa-youtube text-xl size-10  rounded-full inline-flex justify-center items-center bg-[#3A3A77]"></i>
+                    </div>
+                </div>
+                <div class="flex w-[100%] justify-between lg:w-[50%] lg:gap-32">
+                    <div>
+                        <p class="text-white text-3xl mb-8">Useful Links</p>
+                        <div class="flex flex-col text-[white] gap-5">
+                            <ul class="space-y-5 opacity-50">
+                                <li class="hover:text-[#A032DF]">
+                                    <a href="#">
+                                        Home
+                                    </a>
+                                </li>
+                                <li class="hover:text-[#A032DF]">
+                                    <a href="#">
+                                        Exchange
+                                    </a>
+                                </li>
+                                <li class="hover:text-[#A032DF]">
+                                    <a href="#">
+                                        Features
+                                    </a>
+                                </li>
+                                <li class="hover:text-[#A032DF]">
+                                    <a href="#">
+                                        FAQ
+                                    </a>
+                                </li>
+                                <li class="hover:text-[#A032DF]">
+                                    <a href="#">
+                                        Contacts Us
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-white text-3xl mb-8">Contact Us</p>
+                        <div class="flex flex-col text-[white] gap-5">
+                            <ul class="space-y-5 opacity-50 ">
+                                <li>
+                                    <a href="#" class="hover:text-[#A032DF]">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>(406)555-012</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="hover:text-[#A032DF]">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>tim.jennings@example.com></span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="hover:text-[#A032DF]">
+                                        <i class="fa-solid fa-house"></i>
+                                        <span>Elgin St. Celina, Delaware 10299</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
